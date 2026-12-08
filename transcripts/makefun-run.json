@@ -6,12 +6,12 @@
     "via": "Muse parent agent handed the user's bounty entry task to this browser agent"
   },
   "system_prompt": {
-    "status": "missing",
-    "why": "The browser agent's system prompt is not exposed to the agent as a file in this session."
+    "status": "gap",
+    "why": null
   },
   "instructions": {
     "status": "none",
-    "why": "No instruction files (CLAUDE.md, AGENTS.md, rules or skills) were present on this machine; the agent ran under the browser task instructions provided in-session."
+    "why": null
   },
   "mcp_servers": [],
   "declared": {
@@ -19,8 +19,14 @@
     "harness_version": "unrecorded",
     "provider": "Muse",
     "model": "Muse Spark",
-    "reasoning_effort": null,
+    "reasoning_effort": "default",
     "notes": "Browser-only agent: repository built through the GitHub web UI; no terminal and no local harness log, so the session was handed over as transcripts/session.json. Parent chats up to the user's own typed prompt are not available as files to this agent."
   },
-  "context": []
+  "context": [],
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "The browser agent's system prompt is not exposed to the agent as a file in this session."
+    }
+  ]
 }
